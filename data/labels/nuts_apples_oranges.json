@@ -1,0 +1,98 @@
+{
+ "image": "nuts_apples_oranges.jpg",
+ "convention": "normalised xyxy, visible (modal) extent",
+ "boxes": [
+  {
+   "cls": "orange",
+   "xyxy": [
+    0.37222,
+    0.06022,
+    0.53556,
+    0.28209
+   ]
+  },
+  {
+   "cls": "orange",
+   "xyxy": [
+    0.26222,
+    0.24406,
+    0.44556,
+    0.52298
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.44,
+    0.30586,
+    0.60333,
+    0.4897
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.59222,
+    0.26307,
+    0.72444,
+    0.43899
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.60889,
+    0.40729,
+    0.74222,
+    0.55784
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.35444,
+    0.45642,
+    0.47556,
+    0.61173
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.47889,
+    0.46117,
+    0.60333,
+    0.61173
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.56889,
+    0.54517,
+    0.72444,
+    0.75753
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.19556,
+    0.53407,
+    0.35444,
+    0.76862
+   ]
+  },
+  {
+   "cls": "apple",
+   "xyxy": [
+    0.39667,
+    0.58954,
+    0.54111,
+    0.78447
+   ]
+  }
+ ],
+ "ignore": [],
+ "note": "the fruit at (548,257,668,352) reads orange by hue but is an apple: deep stem well with a withered stem, apple lenticels, matte russet skin. Confirmed at 5x before labelling."
+}

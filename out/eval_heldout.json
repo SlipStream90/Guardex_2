@@ -1,0 +1,114 @@
+{
+ "iou": 0.5,
+ "per_class": {
+  "apple": {
+   "tp": 5,
+   "fp": 6,
+   "fn": 12
+  },
+  "orange": {
+   "tp": 9,
+   "fp": 4,
+   "fn": 2
+  }
+ },
+ "overall": {
+  "tp": 14,
+  "fp": 10,
+  "fn": 14
+ },
+ "meta": {
+  "refused": 4,
+  "refused_on_fruit": 1,
+  "lime_called_fruit": 4
+ },
+ "per_image": {
+  "fruits_in_bowl_oranges_lime_apples_1": {
+   "apple": {
+    "tp": 1,
+    "fp": 2,
+    "fn": 2
+   },
+   "orange": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 1
+   },
+   "_meta": {
+    "refused": 1,
+    "refused_on_fruit": 0,
+    "lime_called_fruit": 1,
+    "gt_counts": {
+     "orange": 3,
+     "apple": 3,
+     "lime": 3
+    }
+   }
+  },
+  "fruits_in_bowl_oranges_lime_apples_2": {
+   "apple": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 2
+   },
+   "orange": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 1
+   },
+   "_meta": {
+    "refused": 1,
+    "refused_on_fruit": 0,
+    "lime_called_fruit": 1,
+    "gt_counts": {
+     "orange": 3,
+     "apple": 3,
+     "lime": 3
+    }
+   }
+  },
+  "fruits_in_bowl_oranges_lime_apples_3": {
+   "apple": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 3
+   },
+   "orange": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "_meta": {
+    "refused": 1,
+    "refused_on_fruit": 0,
+    "lime_called_fruit": 2,
+    "gt_counts": {
+     "orange": 3,
+     "apple": 3,
+     "lime": 3
+    }
+   }
+  },
+  "nuts_apples_oranges": {
+   "apple": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 5
+   },
+   "orange": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "_meta": {
+    "refused": 1,
+    "refused_on_fruit": 1,
+    "lime_called_fruit": 0,
+    "gt_counts": {
+     "orange": 2,
+     "apple": 8
+    }
+   }
+  }
+ }
+}

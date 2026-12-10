@@ -1,0 +1,19 @@
+# Everything produce/ needs. That is the whole list.
+opencv-python>=4.8
+numpy>=1.24
+
+# What is deliberately NOT here, because the brief forbids a learned detector:
+#   torch / torchvision        no CNN backbone, no detector weights
+#   tensorflow / keras         ditto
+#   onnxruntime                nothing to run: there is no model file
+#   ultralytics / mmdet / timm no YOLO, no DETR, no pretrained anything
+#   transformers / open_clip   no VLM, no CLIP/OWL-ViT embeddings
+#   segment-anything           no SAM
+#   huggingface_hub            nothing is downloaded at import or at run time
+#
+# produce/ imports exactly two third-party modules (cv2, numpy) and the
+# standard library. It reads no weights file of any kind: the only thing
+# fitted to data is a nearest-neighbour bank built at run time from the
+# operator's own cropped patches. Check it:
+#
+#   python tools/check_no_models.py

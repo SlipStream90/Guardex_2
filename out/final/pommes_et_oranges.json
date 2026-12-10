@@ -1,0 +1,125 @@
+{
+ "image": "data/images\\pommes_et_oranges.jpg",
+ "size": [
+  640,
+  480
+ ],
+ "counts": {
+  "orange": 6,
+  "apple": 1,
+  "unknown": 1
+ },
+ "timings_ms": {
+  "prepare_ms": 21.14,
+  "propose_ms": 292.93,
+  "describe_classify_ms": 33.07,
+  "nms_ms": 0.12,
+  "total_ms": 347.27
+ },
+ "detections": [
+  {
+   "bbox": [
+    486,
+    197,
+    581,
+    281
+   ],
+   "cls": "orange",
+   "conf": 0.8291,
+   "d_best": 0.0843,
+   "d_runner_up": 0.4301,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    453,
+    87,
+    599,
+    207
+   ],
+   "cls": "orange",
+   "conf": 0.8241,
+   "d_best": 0.0871,
+   "d_runner_up": 0.3585,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    234,
+    86,
+    323,
+    174
+   ],
+   "cls": "orange",
+   "conf": 0.8217,
+   "d_best": 0.0883,
+   "d_runner_up": 0.3993,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    231,
+    301,
+    360,
+    425
+   ],
+   "cls": "orange",
+   "conf": 0.8004,
+   "d_best": 0.1002,
+   "d_runner_up": 0.4067,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    129,
+    244,
+    255,
+    339
+   ],
+   "cls": "orange",
+   "conf": 0.7868,
+   "d_best": 0.1079,
+   "d_runner_up": 0.3286,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    363,
+    255,
+    521,
+    416
+   ],
+   "cls": "apple",
+   "conf": 0.7858,
+   "d_best": 0.1085,
+   "d_runner_up": 0.3746,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    372,
+    49,
+    501,
+    198
+   ],
+   "cls": "orange",
+   "conf": 0.7504,
+   "d_best": 0.1292,
+   "d_runner_up": 0.3677,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    322,
+    1,
+    419,
+    69
+   ],
+   "cls": "unknown",
+   "conf": 0.0,
+   "d_best": 0.5365,
+   "d_runner_up": 0.5739,
+   "source": "ws"
+  }
+ ]
+}

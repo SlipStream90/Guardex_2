@@ -1,0 +1,294 @@
+{
+ "image": "data/images\\fresh_apples_and_vitamin_c_supplement_in_a_woode.jpg",
+ "size": [
+  640,
+  427
+ ],
+ "counts": {
+  "apple": 17,
+  "orange": 2,
+  "unknown": 2
+ },
+ "timings_ms": {
+  "prepare_ms": 19.07,
+  "propose_ms": 299.89,
+  "describe_classify_ms": 48.43,
+  "nms_ms": 0.12,
+  "total_ms": 367.52
+ },
+ "detections": [
+  {
+   "bbox": [
+    1,
+    187,
+    32,
+    247
+   ],
+   "cls": "apple",
+   "conf": 0.8143,
+   "d_best": 0.0925,
+   "d_runner_up": 0.4575,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    571,
+    237,
+    619,
+    266
+   ],
+   "cls": "apple",
+   "conf": 0.751,
+   "d_best": 0.1289,
+   "d_runner_up": 0.4255,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    153,
+    359,
+    216,
+    409
+   ],
+   "cls": "apple",
+   "conf": 0.7432,
+   "d_best": 0.1336,
+   "d_runner_up": 0.4992,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    522,
+    230,
+    580,
+    277
+   ],
+   "cls": "apple",
+   "conf": 0.7274,
+   "d_best": 0.1432,
+   "d_runner_up": 0.3219,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    390,
+    175,
+    468,
+    248
+   ],
+   "cls": "apple",
+   "conf": 0.7146,
+   "d_best": 0.1512,
+   "d_runner_up": 0.3754,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    516,
+    120,
+    610,
+    167
+   ],
+   "cls": "apple",
+   "conf": 0.7053,
+   "d_best": 0.1571,
+   "d_runner_up": 0.4818,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    235,
+    74,
+    305,
+    123
+   ],
+   "cls": "apple",
+   "conf": 0.7029,
+   "d_best": 0.1586,
+   "d_runner_up": 0.5729,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    198,
+    32,
+    257,
+    106
+   ],
+   "cls": "apple",
+   "conf": 0.6991,
+   "d_best": 0.1611,
+   "d_runner_up": 0.3941,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    489,
+    106,
+    535,
+    140
+   ],
+   "cls": "apple",
+   "conf": 0.692,
+   "d_best": 0.1656,
+   "d_runner_up": 0.3589,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    123,
+    196,
+    157,
+    223
+   ],
+   "cls": "apple",
+   "conf": 0.6513,
+   "d_best": 0.193,
+   "d_runner_up": 0.466,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    501,
+    401,
+    541,
+    426
+   ],
+   "cls": "apple",
+   "conf": 0.6047,
+   "d_best": 0.2263,
+   "d_runner_up": 0.5775,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    549,
+    261,
+    626,
+    295
+   ],
+   "cls": "apple",
+   "conf": 0.556,
+   "d_best": 0.2641,
+   "d_runner_up": 0.6028,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    341,
+    182,
+    370,
+    226
+   ],
+   "cls": "apple",
+   "conf": 0.5493,
+   "d_best": 0.2696,
+   "d_runner_up": 0.5926,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    526,
+    408,
+    559,
+    426
+   ],
+   "cls": "apple",
+   "conf": 0.4971,
+   "d_best": 0.3104,
+   "d_runner_up": 0.64,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    377,
+    121,
+    432,
+    149
+   ],
+   "cls": "apple",
+   "conf": 0.4684,
+   "d_best": 0.192,
+   "d_runner_up": 0.3207,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    402,
+    170,
+    439,
+    195
+   ],
+   "cls": "orange",
+   "conf": 0.4174,
+   "d_best": 0.2556,
+   "d_runner_up": 0.4332,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    173,
+    134,
+    204,
+    196
+   ],
+   "cls": "apple",
+   "conf": 0.2041,
+   "d_best": 0.238,
+   "d_runner_up": 0.3037,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    316,
+    6,
+    375,
+    48
+   ],
+   "cls": "apple",
+   "conf": 0.1142,
+   "d_best": 0.2474,
+   "d_runner_up": 0.2842,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    88,
+    101,
+    147,
+    182
+   ],
+   "cls": "orange",
+   "conf": 0.109,
+   "d_best": 0.2832,
+   "d_runner_up": 0.3268,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    418,
+    15,
+    488,
+    49
+   ],
+   "cls": "unknown",
+   "conf": 0.0,
+   "d_best": 0.5484,
+   "d_runner_up": 0.5937,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    548,
+    80,
+    601,
+    114
+   ],
+   "cls": "unknown",
+   "conf": 0.0,
+   "d_best": 0.5419,
+   "d_runner_up": 0.5871,
+   "source": "ws"
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "image": "data/images\\cosuri_cu_portocale_si_mere.jpg",
+ "size": [
+  640,
+  480
+ ],
+ "counts": {
+  "orange": 23,
+  "apple": 12,
+  "unknown": 2
+ },
+ "timings_ms": {
+  "prepare_ms": 22.22,
+  "propose_ms": 414.59,
+  "describe_classify_ms": 92.63,
+  "nms_ms": 0.44,
+  "total_ms": 529.91
+ },
+ "detections": [
+  {
+   "bbox": [
+    274,
+    101,
+    337,
+    135
+   ],
+   "cls": "orange",
+   "conf": 0.8224,
+   "d_best": 0.088,
+   "d_runner_up": 0.3845,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    442,
+    403,
+    485,
+    464
+   ],
+   "cls": "apple",
+   "conf": 0.804,
+   "d_best": 0.0982,
+   "d_runner_up": 0.3802,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    92,
+    231,
+    171,
+    298
+   ],
+   "cls": "orange",
+   "conf": 0.7833,
+   "d_best": 0.1099,
+   "d_runner_up": 0.3221,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    396,
+    398,
+    459,
+    477
+   ],
+   "cls": "apple",
+   "conf": 0.7794,
+   "d_best": 0.1121,
+   "d_runner_up": 0.4955,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    53,
+    246,
+    95,
+    299
+   ],
+   "cls": "orange",
+   "conf": 0.7773,
+   "d_best": 0.1134,
+   "d_runner_up": 0.386,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    45,
+    124,
+    113,
+    166
+   ],
+   "cls": "orange",
+   "conf": 0.773,
+   "d_best": 0.1159,
+   "d_runner_up": 0.3791,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    1,
+    6,
+    92,
+    60
+   ],
+   "cls": "orange",
+   "conf": 0.7674,
+   "d_best": 0.1191,
+   "d_runner_up": 0.3657,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    331,
+    429,
+    376,
+    467
+   ],
+   "cls": "apple",
+   "conf": 0.7507,
+   "d_best": 0.129,
+   "d_runner_up": 0.5334,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    223,
+    101,
+    274,
+    137
+   ],
+   "cls": "orange",
+   "conf": 0.7356,
+   "d_best": 0.1382,
+   "d_runner_up": 0.3736,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    40,
+    47,
+    94,
+    74
+   ],
+   "cls": "orange",
+   "conf": 0.7236,
+   "d_best": 0.1456,
+   "d_runner_up": 0.3754,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    1,
+    70,
+    68,
+    127
+   ],
+   "cls": "orange",
+   "conf": 0.721,
+   "d_best": 0.1472,
+   "d_runner_up": 0.3624,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    155,
+    20,
+    217,
+    59
+   ],
+   "cls": "orange",
+   "conf": 0.7208,
+   "d_best": 0.1473,
+   "d_runner_up": 0.4113,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    1,
+    114,
+    76,
+    154
+   ],
+   "cls": "orange",
+   "conf": 0.7101,
+   "d_best": 0.1541,
+   "d_runner_up": 0.3329,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    242,
+    63,
+    308,
+    133
+   ],
+   "cls": "orange",
+   "conf": 0.7059,
+   "d_best": 0.1567,
+   "d_runner_up": 0.3618,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    56,
+    97,
+    98,
+    126
+   ],
+   "cls": "apple",
+   "conf": 0.7048,
+   "d_best": 0.1575,
+   "d_runner_up": 0.5147,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    117,
+    1,
+    167,
+    42
+   ],
+   "cls": "orange",
+   "conf": 0.7001,
+   "d_best": 0.1604,
+   "d_runner_up": 0.3509,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    595,
+    290,
+    639,
+    363
+   ],
+   "cls": "apple",
+   "conf": 0.6959,
+   "d_best": 0.1631,
+   "d_runner_up": 0.4347,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    465,
+    394,
+    542,
+    471
+   ],
+   "cls": "apple",
+   "conf": 0.6804,
+   "d_best": 0.1733,
+   "d_runner_up": 0.3984,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    81,
+    76,
+    148,
+    143
+   ],
+   "cls": "orange",
+   "conf": 0.6587,
+   "d_best": 0.1846,
+   "d_runner_up": 0.3811,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    553,
+    444,
+    620,
+    479
+   ],
+   "cls": "orange",
+   "conf": 0.6391,
+   "d_best": 0.1812,
+   "d_runner_up": 0.3633,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    542,
+    209,
+    639,
+    290
+   ],
+   "cls": "apple",
+   "conf": 0.6339,
+   "d_best": 0.1603,
+   "d_runner_up": 0.3089,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    180,
+    53,
+    269,
+    111
+   ],
+   "cls": "orange",
+   "conf": 0.6251,
+   "d_best": 0.1872,
+   "d_runner_up": 0.373,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    1,
+    143,
+    70,
+    180
+   ],
+   "cls": "orange",
+   "conf": 0.5749,
+   "d_best": 0.1827,
+   "d_runner_up": 0.3407,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    100,
+    22,
+    144,
+    45
+   ],
+   "cls": "orange",
+   "conf": 0.5699,
+   "d_best": 0.1933,
+   "d_runner_up": 0.3641,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    561,
+    127,
+    639,
+    178
+   ],
+   "cls": "apple",
+   "conf": 0.5633,
+   "d_best": 0.2281,
+   "d_runner_up": 0.45,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    376,
+    318,
+    467,
+    390
+   ],
+   "cls": "apple",
+   "conf": 0.5532,
+   "d_best": 0.1753,
+   "d_runner_up": 0.3157,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    459,
+    255,
+    497,
+    299
+   ],
+   "cls": "orange",
+   "conf": 0.5245,
+   "d_best": 0.2126,
+   "d_runner_up": 0.3899,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    191,
+    210,
+    271,
+    275
+   ],
+   "cls": "apple",
+   "conf": 0.4801,
+   "d_best": 0.1557,
+   "d_runner_up": 0.2527,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    491,
+    214,
+    571,
+    277
+   ],
+   "cls": "orange",
+   "conf": 0.2762,
+   "d_best": 0.2457,
+   "d_runner_up": 0.3442,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    542,
+    155,
+    604,
+    211
+   ],
+   "cls": "apple",
+   "conf": 0.2752,
+   "d_best": 0.25,
+   "d_runner_up": 0.3508,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    441,
+    268,
+    491,
+    354
+   ],
+   "cls": "orange",
+   "conf": 0.2663,
+   "d_best": 0.2454,
+   "d_runner_up": 0.3394,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    97,
+    36,
+    185,
+    103
+   ],
+   "cls": "apple",
+   "conf": 0.1859,
+   "d_best": 0.205,
+   "d_runner_up": 0.2519,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    139,
+    91,
+    198,
+    134
+   ],
+   "cls": "orange",
+   "conf": 0.1482,
+   "d_best": 0.3054,
+   "d_runner_up": 0.3749,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    576,
+    174,
+    639,
+    227
+   ],
+   "cls": "orange",
+   "conf": 0.1237,
+   "d_best": 0.239,
+   "d_runner_up": 0.277,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    457,
+    452,
+    533,
+    479
+   ],
+   "cls": "orange",
+   "conf": 0.1196,
+   "d_best": 0.2254,
+   "d_runner_up": 0.2589,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    164,
+    1,
+    277,
+    77
+   ],
+   "cls": "unknown",
+   "conf": 0.0,
+   "d_best": 0.2274,
+   "d_runner_up": 0.2371,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    568,
+    417,
+    639,
+    479
+   ],
+   "cls": "unknown",
+   "conf": 0.0,
+   "d_best": 0.2718,
+   "d_runner_up": 0.2756,
+   "source": "ws"
+  }
+ ]
+}

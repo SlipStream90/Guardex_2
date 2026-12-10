@@ -1,0 +1,112 @@
+{
+ "image": "data/images\\fruits_in_bowl_oranges_lime_apples_3.jpg",
+ "size": [
+  480,
+  640
+ ],
+ "counts": {
+  "orange": 3,
+  "apple": 3,
+  "unknown": 1
+ },
+ "timings_ms": {
+  "prepare_ms": 26.74,
+  "propose_ms": 246.97,
+  "describe_classify_ms": 23.62,
+  "nms_ms": 0.06,
+  "total_ms": 297.39
+ },
+ "detections": [
+  {
+   "bbox": [
+    60,
+    140,
+    213,
+    308
+   ],
+   "cls": "orange",
+   "conf": 0.7978,
+   "d_best": 0.1016,
+   "d_runner_up": 0.3791,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    139,
+    295,
+    283,
+    478
+   ],
+   "cls": "orange",
+   "conf": 0.743,
+   "d_best": 0.1337,
+   "d_runner_up": 0.3482,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    186,
+    94,
+    268,
+    183
+   ],
+   "cls": "apple",
+   "conf": 0.6223,
+   "d_best": 0.2135,
+   "d_runner_up": 0.4722,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    258,
+    185,
+    339,
+    277
+   ],
+   "cls": "orange",
+   "conf": 0.3781,
+   "d_best": 0.2132,
+   "d_runner_up": 0.3283,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    371,
+    251,
+    426,
+    333
+   ],
+   "cls": "apple",
+   "conf": 0.3542,
+   "d_best": 0.251,
+   "d_runner_up": 0.3898,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    210,
+    258,
+    277,
+    361
+   ],
+   "cls": "apple",
+   "conf": 0.2972,
+   "d_best": 0.3288,
+   "d_runner_up": 0.5101,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    349,
+    100,
+    440,
+    222
+   ],
+   "cls": "unknown",
+   "conf": 0.0,
+   "d_best": 0.5436,
+   "d_runner_up": 0.6089,
+   "source": "ws"
+  }
+ ]
+}

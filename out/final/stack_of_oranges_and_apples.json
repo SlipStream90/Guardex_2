@@ -1,0 +1,306 @@
+{
+ "image": "data/images\\stack_of_oranges_and_apples.jpg",
+ "size": [
+  640,
+  480
+ ],
+ "counts": {
+  "orange": 20,
+  "apple": 2
+ },
+ "timings_ms": {
+  "prepare_ms": 23.11,
+  "propose_ms": 290.88,
+  "describe_classify_ms": 59.33,
+  "nms_ms": 0.25,
+  "total_ms": 373.59
+ },
+ "detections": [
+  {
+   "bbox": [
+    49,
+    82,
+    152,
+    160
+   ],
+   "cls": "orange",
+   "conf": 0.7791,
+   "d_best": 0.1123,
+   "d_runner_up": 0.3947,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    413,
+    227,
+    482,
+    300
+   ],
+   "cls": "orange",
+   "conf": 0.7784,
+   "d_best": 0.1127,
+   "d_runner_up": 0.4522,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    222,
+    177,
+    309,
+    244
+   ],
+   "cls": "orange",
+   "conf": 0.7771,
+   "d_best": 0.1135,
+   "d_runner_up": 0.398,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    274,
+    227,
+    365,
+    319
+   ],
+   "cls": "orange",
+   "conf": 0.7749,
+   "d_best": 0.1148,
+   "d_runner_up": 0.4167,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    149,
+    46,
+    249,
+    113
+   ],
+   "cls": "orange",
+   "conf": 0.7685,
+   "d_best": 0.1185,
+   "d_runner_up": 0.3926,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    281,
+    139,
+    384,
+    240
+   ],
+   "cls": "orange",
+   "conf": 0.7662,
+   "d_best": 0.1198,
+   "d_runner_up": 0.4279,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    373,
+    165,
+    440,
+    236
+   ],
+   "cls": "orange",
+   "conf": 0.7632,
+   "d_best": 0.1216,
+   "d_runner_up": 0.419,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    214,
+    60,
+    301,
+    151
+   ],
+   "cls": "orange",
+   "conf": 0.7551,
+   "d_best": 0.1264,
+   "d_runner_up": 0.4149,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    157,
+    326,
+    258,
+    430
+   ],
+   "cls": "orange",
+   "conf": 0.7471,
+   "d_best": 0.1312,
+   "d_runner_up": 0.4187,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    241,
+    313,
+    345,
+    408
+   ],
+   "cls": "orange",
+   "conf": 0.7463,
+   "d_best": 0.1317,
+   "d_runner_up": 0.4242,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    282,
+    103,
+    390,
+    167
+   ],
+   "cls": "orange",
+   "conf": 0.7457,
+   "d_best": 0.1321,
+   "d_runner_up": 0.4263,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    197,
+    233,
+    292,
+    330
+   ],
+   "cls": "orange",
+   "conf": 0.7426,
+   "d_best": 0.1339,
+   "d_runner_up": 0.4552,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    324,
+    302,
+    414,
+    388
+   ],
+   "cls": "orange",
+   "conf": 0.7421,
+   "d_best": 0.1342,
+   "d_runner_up": 0.4284,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    456,
+    284,
+    530,
+    356
+   ],
+   "cls": "orange",
+   "conf": 0.7365,
+   "d_best": 0.1376,
+   "d_runner_up": 0.4319,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    396,
+    283,
+    477,
+    371
+   ],
+   "cls": "orange",
+   "conf": 0.7343,
+   "d_best": 0.139,
+   "d_runner_up": 0.4294,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    151,
+    95,
+    218,
+    146
+   ],
+   "cls": "orange",
+   "conf": 0.7333,
+   "d_best": 0.1396,
+   "d_runner_up": 0.3915,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    29,
+    336,
+    146,
+    461
+   ],
+   "cls": "orange",
+   "conf": 0.7281,
+   "d_best": 0.1428,
+   "d_runner_up": 0.458,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    363,
+    229,
+    425,
+    305
+   ],
+   "cls": "orange",
+   "conf": 0.7189,
+   "d_best": 0.1485,
+   "d_runner_up": 0.4377,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    46,
+    142,
+    120,
+    209
+   ],
+   "cls": "orange",
+   "conf": 0.6646,
+   "d_best": 0.1839,
+   "d_runner_up": 0.4534,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    1,
+    157,
+    51,
+    211
+   ],
+   "cls": "apple",
+   "conf": 0.5472,
+   "d_best": 0.2126,
+   "d_runner_up": 0.4011,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    1,
+    119,
+    89,
+    166
+   ],
+   "cls": "orange",
+   "conf": 0.3394,
+   "d_best": 0.1952,
+   "d_runner_up": 0.2828,
+   "source": "ws"
+  },
+  {
+   "bbox": [
+    549,
+    389,
+    639,
+    479
+   ],
+   "cls": "apple",
+   "conf": 0.0631,
+   "d_best": 0.5461,
+   "d_runner_up": 0.6337,
+   "source": "ws"
+  }
+ ]
+}
